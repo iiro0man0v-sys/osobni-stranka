@@ -1,5 +1,11 @@
 # Osobní stránka – Ivan Romanov
 
+Jednoduchá osobní webová stránka studenta 3. ročníku IT na SPŠE Ječná. Obsahuje sekce O mně, ukázky vybraných projektů (hra v Unity, Telegram bot v Pythonu, IoT projekt s FastAPI), tabulku dovedností a kontakt. Stránka je udělaná mobile-first, ovládá se i klávesnicí a splňuje požadavky přístupnosti WCAG 2.2 na úrovni AA (viz [ACCESSIBILITY.md](ACCESSIBILITY.md)).
+
+## Nasazená verze
+
+Stránka je nasazená přes GitHub Pages na adrese: <https://iiro0man0v-sys.github.io/osobni-stranka/>
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
