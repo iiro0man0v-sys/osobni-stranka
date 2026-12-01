@@ -349,9 +349,73 @@ footer {
 }
 
 @media (prefers-contrast: more) {
+  :root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-alt: #f3f4f6;
+    --text: #000000;
+    --text-muted: #000000;
+    --accent: #002b7f;
+    --accent-hover: #00184d;
+    --accent-contrast: #ffffff;
+    --border: #000000;
+    --focus: #000000;
+  }
+
+  body,
+  .site-header,
+  main,
+  section,
+  article,
+  .card,
+  table,
+  footer {
+    background-image: none;
+  }
+
+  .card,
+  table,
+  th,
+  td,
+  nav a,
+  .skip-link {
+    border: 0.125rem solid var(--border);
+  }
+
+  .site-header {
+    border-bottom-width: 0.1875rem;
+  }
+
+  footer {
+    border-top-width: 0.1875rem;
+  }
+
+  a,
+  nav a,
+  .skip-link {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+    text-underline-offset: 0.2rem;
+  }
+
   :focus-visible {
-    outline-width: 4px;
-    outline-color: Highlight;
+    outline-width: 0.25rem;
+    outline-color: var(--focus);
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #000000;
+    --surface-alt: #1a1a1a;
+    --text: #ffffff;
+    --text-muted: #ffffff;
+    --accent: #99d6ff;
+    --accent-hover: #ccebff;
+    --accent-contrast: #000000;
+    --border: #ffffff;
+    --focus: #ffff00;
   }
 }
 
