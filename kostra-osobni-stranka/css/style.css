@@ -479,12 +479,47 @@ footer {
 }
 
 @media (forced-colors: active) {
-  :focus-visible {
-    outline: 3px solid Highlight;
+  .card {
+    background-color: Canvas;
+    color: CanvasText;
+    border: 0.125rem solid CanvasText;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
+  .site-header {
+    border-bottom: 0.125rem solid CanvasText;
+  }
+
+  footer {
+    border-top: 0.125rem solid CanvasText;
+  }
+
+  table,
+  th,
+  td {
+    border: 0.0625rem solid CanvasText;
+  }
+
+  .skip-link,
+  nav a {
+    background-color: ButtonFace;
+    color: LinkText;
+    border: 0.125rem solid ButtonBorder;
+  }
+
+  .skip-link:hover,
+  nav a:hover {
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+
+  :focus-visible,
   .skip-link:focus,
-  .skip-link:focus-visible {
-    outline: 3px solid Highlight;
+  .skip-link:focus-visible,
+  nav a:focus-visible {
+    outline: 0.1875rem solid Highlight;
+    outline-offset: 0.1875rem;
   }
 }
