@@ -11,7 +11,6 @@
   --accent-contrast: #ffffff;
   --border: #64748b;
   --focus: #005fcc;
-  --focus-on-dark: #ffbf47;
   --max-width: 60rem;
 }
 
@@ -24,6 +23,7 @@
 html {
   font-size: 100%;
   scroll-behavior: smooth;
+  scroll-padding-top: 1.5rem;
 }
 
 body {
@@ -62,7 +62,10 @@ a:hover {
 }
 
 .skip-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
   margin: 0.5rem;
   padding: 0.5rem 1rem;
   background-color: var(--accent);
@@ -80,7 +83,7 @@ a:hover {
 }
 
 .skip-link:focus-visible {
-  outline: 0.1875rem solid var(--focus-on-dark);
+  outline: 0.1875rem solid var(--focus);
   outline-offset: 0.1875rem;
 }
 
@@ -120,7 +123,11 @@ nav ul {
 }
 
 nav a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
   text-align: center;
   padding: 0.625rem 0.875rem;
   background-color: var(--surface);
@@ -260,6 +267,13 @@ address {
   font-style: normal;
 }
 
+address a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+  padding-block: 0.25rem;
+}
+
 footer {
   padding-block: 1.5rem;
   border-top: 0.125rem solid var(--border);
@@ -288,7 +302,7 @@ footer {
   }
 
   nav a {
-    display: inline-block;
+    display: inline-flex;
     text-align: left;
   }
 
@@ -370,7 +384,6 @@ footer {
     --accent-contrast: #0b1324;
     --border: #94a3b8;
     --focus: #7cc4ff;
-    --focus-on-dark: #ffbf47;
   }
 }
 
