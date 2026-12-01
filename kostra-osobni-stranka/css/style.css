@@ -11,7 +11,6 @@
   --accent-contrast: #ffffff;
   --border: #64748b;
   --focus: #005fcc;
-  --focus-on-dark: #ffbf47;
   --max-width: 60rem;
 }
 
@@ -80,7 +79,7 @@ a:hover {
 }
 
 .skip-link:focus-visible {
-  outline: 0.1875rem solid var(--focus-on-dark);
+  outline: 0.1875rem solid var(--focus);
   outline-offset: 0.1875rem;
 }
 
@@ -370,7 +369,6 @@ footer {
     --accent-contrast: #0b1324;
     --border: #94a3b8;
     --focus: #7cc4ff;
-    --focus-on-dark: #ffbf47;
   }
 }
 
